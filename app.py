@@ -11,6 +11,14 @@ st.caption("Teknologi Audit: memeriksa 100% transaksi dengan Isolation Forest, B
 KOLOM = ["tanggal", "uraian", "akun", "pihak", "jumlah"]
 
 file = st.sidebar.file_uploader("Upload data transaksi (CSV)", type="csv")
+TEMPLATE = (
+    "tanggal,uraian,akun,pihak,jumlah\n"
+    "2026-03-02,Pembelian ATK,Belanja ATK,CV Maju Jaya,2500000\n"
+    "2026-03-05,Perjalanan dinas,Belanja Perjalanan Dinas,PT Bina Karya,4200000\n"
+    "2026-03-09,Jasa pemeliharaan,Belanja Pemeliharaan,UD Sumber Rejeki,3100000\n"
+)
+st.sidebar.download_button("Unduh template CSV", TEMPLATE.encode("utf-8"),
+                           "template_transaksi.csv", "text/csv")
 kontaminasi = st.sidebar.slider("Perkiraan proporsi anomali", 0.01, 0.20, 0.05, 0.01)
 
 if file is None:
