@@ -65,13 +65,20 @@ def alasan(r):
 
 df["alasan"] = df.apply(alasan, axis=1)
 df["jumlah_flag"] = df[["flag_ai", "flag_ganda", "flag_bulat", "flag_akhir_pekan"]].sum(axis=1)
-temuan = df[df["jumlah_flag"] > 0].sort_values(["jumlah_flag", "skor_ai"], ascending=False)
+
+# Skor risiko 0-100: 50% dari skor AI (dinormalkan) + bobot aturan audit
+ai_norm = (df["skor_ai"] - df["skor_ai"].min()) / (df["skor_ai"].max() - df["skor_ai"].min() + 1e-9)
+df["skor_risiko"] = (50 * ai_norm + 20 * df["flag_ganda"] + 15 * df["flag_bulat"]
+                     + 15 * df["flag_akhir_pekan"] + 15 * df["flag_ai"]).clip(upper=100).round().astype(int)
+df["level_risiko"] = pd.cut(df["skor_risiko"], [-1, 39, 69, 100], labels=["Rendah", "Sedang", "Tinggi"]).astype(str)
+temuan = df[df["jumlah_flag"] > 0].sort_values("skor_risiko", ascending=False)
 df["status"] = np.where(df["jumlah_flag"] > 0, "Ditandai", "Normal")
 
-c1, c2, c3 = st.columns(3)
+c1, c2, c3, c4 = st.columns(4)
 c1.metric("Total transaksi diperiksa", f"{len(df):,}")
 c2.metric("Transaksi ditandai", f"{len(temuan):,}")
 c3.metric("Persentase ditandai", f"{len(temuan) / len(df):.1%}")
+c4.metric("Risiko tinggi", f"{(temuan['level_risiko'] == 'Tinggi').sum():,}")
 
 st.subheader("Sebaran transaksi")
 grafik = alt.Chart(df).mark_circle(size=60).encode(
@@ -79,14 +86,28 @@ grafik = alt.Chart(df).mark_circle(size=60).encode(
     y=alt.Y("jumlah:Q", title="Jumlah (Rp)"),
     color=alt.Color("status:N", scale=alt.Scale(domain=["Normal", "Ditandai"],
                                                 range=["#4c78a8", "#e45756"])),
-    tooltip=["tanggal", "uraian", "pihak", "jumlah", "alasan"],
+    tooltip=["tanggal", "uraian", "pihak", "jumlah", "skor_risiko", "alasan"],
 ).interactive()
 st.altair_chart(grafik, width="stretch")
 
 st.subheader("Daftar transaksi yang perlu diperiksa auditor")
-st.dataframe(temuan[KOLOM + ["skor_ai", "alasan"]], width="stretch")
-st.download_button("Unduh temuan (CSV)", temuan[KOLOM + ["skor_ai", "alasan"]]
+st.caption("Urut dari skor risiko tertinggi (0-100). Level: Rendah < 40, Sedang 40-69, Tinggi >= 70.")
+st.dataframe(temuan[KOLOM + ["skor_risiko", "level_risiko", "alasan"]], width="stretch")
+st.download_button("Unduh temuan (CSV)", temuan[KOLOM + ["skor_risiko", "level_risiko", "alasan"]]
                    .to_csv(index=False).encode("utf-8"), "temuan_audit.csv", "text/csv")
+
+# Peringkat pihak berisiko
+st.subheader("Peringkat pihak berisiko")
+per_pihak = df.groupby("pihak").agg(
+    jumlah_transaksi=("jumlah", "size"),
+    ditandai=("jumlah_flag", lambda x: int((x > 0).sum())),
+    rata_rata_skor=("skor_risiko", "mean"),
+).reset_index()
+per_pihak["persen_ditandai"] = (per_pihak["ditandai"] / per_pihak["jumlah_transaksi"] * 100).round(1)
+per_pihak["rata_rata_skor"] = per_pihak["rata_rata_skor"].round(1)
+per_pihak = per_pihak.sort_values(["ditandai", "rata_rata_skor"], ascending=False).reset_index(drop=True)
+st.dataframe(per_pihak, width="stretch")
+st.bar_chart(per_pihak.set_index("pihak")["ditandai"])
 
 # 3. Benford's Law
 st.subheader("Analisis Benford's Law (digit pertama)")
