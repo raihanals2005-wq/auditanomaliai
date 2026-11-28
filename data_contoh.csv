@@ -1,0 +1,316 @@
+tanggal,uraian,akun,pihak,jumlah
+2026-01-01,Pembayaran belanja,Belanja Perjalanan Dinas,Toko Sejahtera,5280262
+2026-01-01,Pembayaran belanja,Belanja Perjalanan Dinas,PT Bina Karya,459525
+2026-01-02,Pembayaran belanja,Belanja Konsumsi,PT Andalan Nusa,21752437
+2026-01-02,Pembayaran belanja,Belanja ATK,CV Maju Jaya,274429
+2026-01-02,Pembayaran belanja,Belanja Jasa,CV Riau Mandiri,522058
+2026-01-05,Pembayaran belanja,Belanja Perjalanan Dinas,CV Riau Mandiri,4179289
+2026-01-05,Pembayaran belanja,Belanja Jasa,CV Riau Mandiri,6689930
+2026-01-07,Pembayaran belanja,Belanja ATK,UD Sumber Rejeki,1540673
+2026-01-12,Pembayaran belanja,Belanja Pemeliharaan,PT Bina Karya,11311323
+2026-01-13,Pembayaran belanja,Belanja Konsumsi,Toko Sejahtera,5206330
+2026-01-13,Pembayaran belanja,Belanja ATK,UD Sumber Rejeki,1571588
+2026-01-14,Pembayaran belanja,Belanja Konsumsi,Toko Sejahtera,3217296
+2026-01-15,Pembayaran belanja,Belanja Konsumsi,Toko Sejahtera,506611
+2026-01-15,Pembayaran belanja,Belanja ATK,CV Maju Jaya,7868868
+2026-01-15,Pembayaran belanja,Belanja Jasa,CV Maju Jaya,9129751
+2026-01-16,Pembayaran belanja,Belanja Konsumsi,PT Andalan Nusa,3803647
+2026-01-22,Pembayaran belanja,Belanja Perjalanan Dinas,CV Riau Mandiri,2071358
+2026-01-26,Pembayaran belanja,Belanja Jasa,CV Riau Mandiri,7382805
+2026-01-26,Pembayaran belanja,Belanja Perjalanan Dinas,PT Andalan Nusa,1368167
+2026-01-26,Pembayaran belanja mendesak,Belanja ATK,CV Fiktif Abadi,866000000
+2026-01-27,Pembayaran belanja,Belanja Pemeliharaan,Toko Sejahtera,668068
+2026-01-27,Pembayaran belanja,Belanja Pemeliharaan,PT Bina Karya,1840649
+2026-01-27,Pembayaran belanja,Belanja Pemeliharaan,CV Maju Jaya,454827
+2026-01-27,Pembayaran belanja,Belanja Konsumsi,CV Maju Jaya,5337644
+2026-01-29,Pembayaran belanja,Belanja ATK,Toko Sejahtera,5381565
+2026-02-02,Pembayaran belanja,Belanja Konsumsi,PT Andalan Nusa,4657365
+2026-02-02,Pembayaran belanja,Belanja Perjalanan Dinas,CV Riau Mandiri,788633
+2026-02-03,Pembayaran belanja,Belanja ATK,Toko Sejahtera,3414628
+2026-02-03,Pembayaran belanja,Belanja Jasa,CV Maju Jaya,4667577
+2026-02-03,Pembayaran belanja,Belanja Pemeliharaan,PT Andalan Nusa,54768231
+2026-02-03,Pembayaran belanja,Belanja Konsumsi,PT Bina Karya,1032574
+2026-02-03,Pembayaran belanja,Belanja Perjalanan Dinas,PT Andalan Nusa,2679143
+2026-02-04,Pembayaran belanja,Belanja Pemeliharaan,Toko Sejahtera,5052689
+2026-02-04,Pembayaran belanja,Belanja ATK,PT Bina Karya,2024665
+2026-02-05,Pembayaran belanja,Belanja Perjalanan Dinas,UD Sumber Rejeki,6549073
+2026-02-05,Pembayaran belanja,Belanja Pemeliharaan,CV Riau Mandiri,14931752
+2026-02-06,Pembayaran belanja,Belanja ATK,CV Maju Jaya,6069785
+2026-02-06,Pembayaran belanja mendesak,Belanja ATK,CV Fiktif Abadi,859000000
+2026-02-06,Pembayaran belanja,Belanja Perjalanan Dinas,CV Riau Mandiri,17538573
+2026-02-09,Pembayaran belanja,Belanja Pemeliharaan,CV Maju Jaya,878460
+2026-02-09,Pembayaran belanja,Belanja Konsumsi,PT Andalan Nusa,449643
+2026-02-09,Pembayaran belanja,Belanja Konsumsi,PT Bina Karya,17195831
+2026-02-09,Pembayaran belanja,Belanja ATK,PT Andalan Nusa,1112451
+2026-02-11,Pembayaran belanja mendesak,Belanja ATK,CV Fiktif Abadi,753000000
+2026-02-12,Pembayaran belanja,Belanja ATK,PT Bina Karya,4559182
+2026-02-16,Pembayaran belanja,Belanja Jasa,Toko Sejahtera,13009266
+2026-02-17,Pembayaran belanja,Belanja ATK,CV Riau Mandiri,191870
+2026-02-18,Pembayaran belanja,Belanja Pemeliharaan,UD Sumber Rejeki,4603687
+2026-02-18,Pembayaran belanja,Belanja Jasa,CV Maju Jaya,7670890
+2026-02-18,Pembayaran belanja,Belanja Pemeliharaan,PT Andalan Nusa,3824316
+2026-02-18,Pembayaran belanja,Belanja Perjalanan Dinas,UD Sumber Rejeki,2476965
+2026-02-18,Pembayaran belanja,Belanja ATK,PT Bina Karya,4762325
+2026-02-20,Pembayaran belanja mendesak,Belanja Konsumsi,CV Fiktif Abadi,415000000
+2026-02-24,Pembayaran belanja,Belanja ATK,Toko Sejahtera,610755
+2026-02-24,Pembayaran belanja,Belanja Perjalanan Dinas,CV Riau Mandiri,2180612
+2026-02-25,Pembayaran belanja,Belanja Konsumsi,CV Riau Mandiri,1470543
+2026-02-25,Pembayaran belanja,Belanja Pemeliharaan,PT Andalan Nusa,3264443
+2026-03-02,Pembayaran belanja,Belanja Pemeliharaan,CV Riau Mandiri,1273746
+2026-03-02,Pembayaran belanja,Belanja Pemeliharaan,PT Bina Karya,22199669
+2026-03-04,Pembayaran belanja,Belanja Perjalanan Dinas,CV Riau Mandiri,4766575
+2026-03-04,Pembayaran jasa konsultan,Belanja Jasa,PT Andalan Nusa,100000000
+2026-03-05,Pembayaran belanja,Belanja Jasa,CV Riau Mandiri,1589286
+2026-03-05,Pembayaran belanja,Belanja Konsumsi,PT Bina Karya,4142537
+2026-03-06,Pembayaran belanja,Belanja Jasa,Toko Sejahtera,85535
+2026-03-06,Pembayaran belanja,Belanja ATK,Toko Sejahtera,2418600
+2026-03-06,Pembayaran belanja,Belanja Konsumsi,Toko Sejahtera,97973094
+2026-03-07,Pembayaran akhir pekan,Belanja Jasa,UD Sumber Rejeki,6137000
+2026-03-09,Pembayaran belanja,Belanja Konsumsi,PT Andalan Nusa,458269
+2026-03-09,Pembayaran belanja,Belanja Pemeliharaan,CV Maju Jaya,13845343
+2026-03-10,Pembayaran belanja,Belanja Jasa,PT Bina Karya,2468012
+2026-03-10,Pembayaran belanja,Belanja Konsumsi,PT Bina Karya,782837
+2026-03-11,Pembayaran belanja,Belanja Konsumsi,Toko Sejahtera,1779127
+2026-03-12,Pembayaran belanja,Belanja Jasa,Toko Sejahtera,2344535
+2026-03-13,Pembayaran belanja,Belanja Konsumsi,PT Bina Karya,5136292
+2026-03-16,Pembayaran belanja,Belanja Pemeliharaan,PT Andalan Nusa,571205
+2026-03-16,Pembayaran belanja,Belanja Pemeliharaan,UD Sumber Rejeki,2498236
+2026-03-17,Pembayaran belanja,Belanja Pemeliharaan,Toko Sejahtera,4932784
+2026-03-18,Pembayaran belanja,Belanja ATK,CV Maju Jaya,256251
+2026-03-18,Pembayaran belanja,Belanja Jasa,PT Bina Karya,4474062
+2026-03-18,Pembayaran belanja,Belanja Jasa,CV Riau Mandiri,1393695
+2026-03-18,Pembayaran belanja,Belanja Jasa,Toko Sejahtera,3507633
+2026-03-19,Pembayaran belanja,Belanja ATK,CV Maju Jaya,3541328
+2026-03-20,Pembayaran belanja,Belanja Konsumsi,UD Sumber Rejeki,7373798
+2026-03-23,Pembayaran belanja,Belanja ATK,CV Riau Mandiri,3628647
+2026-03-23,Pembayaran belanja,Belanja ATK,CV Maju Jaya,886847
+2026-03-26,Pembayaran belanja,Belanja ATK,Toko Sejahtera,2099762
+2026-03-30,Pembayaran belanja,Belanja Konsumsi,PT Bina Karya,2465712
+2026-03-30,Pembayaran belanja,Belanja ATK,CV Riau Mandiri,723742
+2026-03-30,Pembayaran belanja,Belanja ATK,PT Bina Karya,1801975
+2026-03-31,Pembayaran belanja,Belanja Perjalanan Dinas,CV Riau Mandiri,138196
+2026-04-01,Pembayaran belanja,Belanja Konsumsi,PT Bina Karya,2533655
+2026-04-01,Pembayaran belanja,Belanja Jasa,CV Maju Jaya,720432
+2026-04-02,Pembayaran belanja,Belanja Jasa,UD Sumber Rejeki,333179
+2026-04-02,Pembayaran belanja,Belanja Jasa,PT Bina Karya,5018444
+2026-04-03,Pembayaran belanja,Belanja ATK,PT Bina Karya,4480642
+2026-04-08,Pembayaran belanja,Belanja Pemeliharaan,PT Andalan Nusa,1794307
+2026-04-09,Pembayaran belanja,Belanja Perjalanan Dinas,CV Maju Jaya,906572
+2026-04-09,Pembayaran belanja,Belanja Konsumsi,CV Maju Jaya,2479979
+2026-04-10,Pembayaran belanja,Belanja Konsumsi,PT Bina Karya,1905638
+2026-04-10,Pembayaran belanja,Belanja ATK,PT Andalan Nusa,543422
+2026-04-13,Pembayaran belanja,Belanja Jasa,Toko Sejahtera,3737786
+2026-04-14,Pembayaran belanja,Belanja Perjalanan Dinas,UD Sumber Rejeki,14277227
+2026-04-15,Pembayaran belanja,Belanja Pemeliharaan,CV Maju Jaya,6667964
+2026-04-15,Pembayaran belanja,Belanja Konsumsi,Toko Sejahtera,1005940
+2026-04-16,Pembayaran belanja,Belanja Perjalanan Dinas,UD Sumber Rejeki,1919980
+2026-04-16,Pembayaran belanja,Belanja Perjalanan Dinas,CV Riau Mandiri,5349978
+2026-04-16,Pembayaran belanja,Belanja Perjalanan Dinas,Toko Sejahtera,3923275
+2026-04-17,Pembayaran belanja,Belanja ATK,CV Maju Jaya,6962987
+2026-04-21,Pembayaran belanja,Belanja Jasa,PT Andalan Nusa,1103591
+2026-04-22,Pembayaran belanja,Belanja Perjalanan Dinas,UD Sumber Rejeki,1940503
+2026-04-22,Pembayaran belanja,Belanja ATK,UD Sumber Rejeki,995280
+2026-04-22,Pembayaran belanja,Belanja Pemeliharaan,CV Riau Mandiri,879744
+2026-04-23,Pembayaran belanja,Belanja Konsumsi,UD Sumber Rejeki,249332
+2026-04-23,Pembayaran belanja,Belanja Konsumsi,CV Maju Jaya,2329804
+2026-04-23,Pembayaran belanja,Belanja ATK,PT Bina Karya,1580801
+2026-04-24,Pembayaran belanja,Belanja Perjalanan Dinas,PT Bina Karya,8458788
+2026-04-24,Pembayaran belanja,Belanja Perjalanan Dinas,UD Sumber Rejeki,3767547
+2026-04-28,Pembayaran belanja,Belanja Konsumsi,PT Andalan Nusa,515900
+2026-04-28,Pembayaran belanja,Belanja Pemeliharaan,CV Riau Mandiri,3615128
+2026-04-29,Pembayaran belanja,Belanja Konsumsi,PT Andalan Nusa,3900242
+2026-04-29,Pembayaran belanja,Belanja ATK,PT Andalan Nusa,19955839
+2026-04-29,Pembayaran belanja,Belanja Konsumsi,CV Maju Jaya,969733
+2026-04-29,Pembayaran belanja,Belanja Pemeliharaan,CV Riau Mandiri,4381268
+2026-04-29,Pembayaran belanja,Belanja Pemeliharaan,CV Maju Jaya,23841614
+2026-04-30,Pembayaran belanja,Belanja ATK,Toko Sejahtera,288624
+2026-04-30,Pembayaran belanja,Belanja Jasa,CV Riau Mandiri,398187
+2026-04-30,Pembayaran belanja,Belanja Konsumsi,PT Andalan Nusa,1604841
+2026-05-04,Pembayaran belanja,Belanja Jasa,PT Bina Karya,5242028
+2026-05-04,Pembayaran belanja,Belanja Perjalanan Dinas,CV Maju Jaya,949284
+2026-05-04,Pembayaran belanja,Belanja ATK,CV Riau Mandiri,2764987
+2026-05-04,Pembayaran belanja,Belanja ATK,CV Maju Jaya,1997252
+2026-05-04,Pembayaran belanja,Belanja Jasa,PT Bina Karya,35227755
+2026-05-05,Pembayaran belanja,Belanja Jasa,UD Sumber Rejeki,2235666
+2026-05-05,Pembayaran belanja,Belanja Konsumsi,PT Bina Karya,2034117
+2026-05-05,Pembayaran belanja,Belanja ATK,CV Riau Mandiri,2179177
+2026-05-06,Pembayaran belanja,Belanja ATK,CV Maju Jaya,18039104
+2026-05-07,Pembayaran belanja,Belanja Konsumsi,CV Maju Jaya,1589184
+2026-05-08,Pembayaran belanja,Belanja Pemeliharaan,CV Maju Jaya,5030892
+2026-05-08,Pembayaran belanja,Belanja ATK,Toko Sejahtera,3647040
+2026-05-12,Pembayaran belanja,Belanja Perjalanan Dinas,UD Sumber Rejeki,4211069
+2026-05-12,Pembayaran belanja,Belanja Pemeliharaan,CV Riau Mandiri,24320843
+2026-05-14,Pembayaran belanja,Belanja Konsumsi,PT Bina Karya,356528
+2026-05-14,Pembayaran belanja,Belanja ATK,CV Riau Mandiri,232272
+2026-05-14,Pembayaran belanja,Belanja Jasa,UD Sumber Rejeki,2101659
+2026-05-15,Pembayaran belanja,Belanja Perjalanan Dinas,UD Sumber Rejeki,1113086
+2026-05-17,Pembayaran akhir pekan,Belanja Jasa,UD Sumber Rejeki,5137000
+2026-05-18,Pembayaran belanja,Belanja Perjalanan Dinas,UD Sumber Rejeki,3247381
+2026-05-18,Pembayaran belanja,Belanja ATK,CV Riau Mandiri,3708028
+2026-05-18,Pembayaran belanja,Belanja Konsumsi,CV Maju Jaya,16241838
+2026-05-20,Pembayaran belanja,Belanja Konsumsi,PT Bina Karya,36269926
+2026-05-20,Pembayaran belanja,Belanja Pemeliharaan,PT Andalan Nusa,6022755
+2026-05-20,Pembayaran belanja,Belanja ATK,CV Maju Jaya,5302873
+2026-05-20,Pembayaran belanja,Belanja Jasa,PT Andalan Nusa,7954468
+2026-05-21,Pembayaran belanja,Belanja Konsumsi,PT Andalan Nusa,5123813
+2026-05-22,Pembayaran belanja,Belanja Perjalanan Dinas,UD Sumber Rejeki,1079791
+2026-05-22,Pembayaran belanja,Belanja Jasa,UD Sumber Rejeki,12000961
+2026-05-25,Pembayaran belanja,Belanja Konsumsi,Toko Sejahtera,2052628
+2026-05-25,Pembayaran belanja,Belanja Perjalanan Dinas,PT Andalan Nusa,16751196
+2026-05-25,Pembayaran belanja,Belanja Perjalanan Dinas,Toko Sejahtera,1844649
+2026-05-26,Pembayaran belanja,Belanja ATK,UD Sumber Rejeki,647321
+2026-05-26,Pembayaran belanja,Belanja Perjalanan Dinas,UD Sumber Rejeki,804503
+2026-05-26,Pembayaran belanja,Belanja Jasa,Toko Sejahtera,2702289
+2026-05-27,Pembayaran belanja,Belanja ATK,CV Maju Jaya,375989
+2026-05-28,Pembayaran belanja,Belanja Jasa,UD Sumber Rejeki,4450456
+2026-05-28,Pembayaran belanja,Belanja Konsumsi,PT Andalan Nusa,5850062
+2026-05-28,Pembayaran belanja,Belanja Jasa,CV Riau Mandiri,1098268
+2026-05-28,Pembayaran belanja,Belanja Perjalanan Dinas,PT Bina Karya,10797117
+2026-05-29,Pembayaran belanja,Belanja Perjalanan Dinas,UD Sumber Rejeki,8205456
+2026-06-02,Pembayaran belanja,Belanja Konsumsi,CV Maju Jaya,3344108
+2026-06-02,Pembayaran belanja,Belanja Konsumsi,Toko Sejahtera,2825544
+2026-06-02,Pembayaran belanja,Belanja ATK,UD Sumber Rejeki,3711691
+2026-06-03,Pembayaran belanja,Belanja Jasa,CV Maju Jaya,1722523
+2026-06-04,Pembayaran jasa konsultan,Belanja Jasa,PT Andalan Nusa,50000000
+2026-06-04,Pembayaran belanja,Belanja Pemeliharaan,CV Maju Jaya,7772788
+2026-06-04,Pembayaran belanja,Belanja Pemeliharaan,CV Riau Mandiri,3747178
+2026-06-05,Pembayaran belanja,Belanja ATK,PT Andalan Nusa,2356757
+2026-06-05,Pembayaran belanja,Belanja Perjalanan Dinas,CV Maju Jaya,789558
+2026-06-08,Pembayaran belanja,Belanja Perjalanan Dinas,CV Riau Mandiri,11428648
+2026-06-08,Pembayaran belanja,Belanja ATK,PT Bina Karya,1877714
+2026-06-10,Pembayaran belanja,Belanja Jasa,CV Riau Mandiri,6351649
+2026-06-11,Pembayaran jasa konsultan,Belanja Jasa,PT Andalan Nusa,75000000
+2026-06-11,Pembayaran belanja,Belanja ATK,Toko Sejahtera,917946
+2026-06-12,Pembayaran belanja,Belanja Perjalanan Dinas,PT Andalan Nusa,991187
+2026-06-12,Pembayaran belanja,Belanja Perjalanan Dinas,UD Sumber Rejeki,6492219
+2026-06-14,Pembayaran akhir pekan,Belanja Jasa,UD Sumber Rejeki,3137000
+2026-06-15,Pembayaran belanja,Belanja Perjalanan Dinas,PT Andalan Nusa,2110199
+2026-06-15,Pembayaran belanja mendesak,Belanja ATK,CV Fiktif Abadi,559000000
+2026-06-16,Pembayaran belanja,Belanja Konsumsi,Toko Sejahtera,3759103
+2026-06-18,Pembayaran belanja,Belanja Perjalanan Dinas,PT Andalan Nusa,333379
+2026-06-18,Pembayaran belanja,Belanja Jasa,Toko Sejahtera,2217187
+2026-06-18,Pembayaran belanja,Belanja Perjalanan Dinas,UD Sumber Rejeki,10753530
+2026-06-19,Pembayaran belanja,Belanja Jasa,PT Bina Karya,7070195
+2026-06-19,Pembayaran belanja,Belanja ATK,Toko Sejahtera,5667170
+2026-06-22,Pembayaran belanja,Belanja Pemeliharaan,CV Maju Jaya,507615
+2026-06-22,Pembayaran belanja,Belanja Jasa,PT Bina Karya,8835995
+2026-06-23,Pembayaran belanja,Belanja Perjalanan Dinas,CV Riau Mandiri,2856786
+2026-06-24,Pembayaran belanja,Belanja Pemeliharaan,CV Maju Jaya,14634858
+2026-06-26,Pembayaran belanja,Belanja Pemeliharaan,PT Andalan Nusa,20737666
+2026-06-26,Pembayaran belanja,Belanja Jasa,PT Bina Karya,3906369
+2026-06-26,Pembayaran belanja,Belanja Jasa,Toko Sejahtera,3829285
+2026-06-29,Pembayaran belanja,Belanja Konsumsi,UD Sumber Rejeki,8179097
+2026-06-29,Pembayaran belanja,Belanja ATK,PT Andalan Nusa,4044895
+2026-06-29,Pembayaran belanja,Belanja Jasa,CV Riau Mandiri,2233787
+2026-06-29,Pembayaran belanja,Belanja Konsumsi,CV Maju Jaya,8238319
+2026-07-01,Pembayaran belanja,Belanja Jasa,CV Maju Jaya,4201478
+2026-07-01,Pembayaran belanja,Belanja Pemeliharaan,UD Sumber Rejeki,1301452
+2026-07-02,Pembayaran belanja,Belanja Konsumsi,PT Andalan Nusa,12323482
+2026-07-03,Pembayaran belanja,Belanja Jasa,Toko Sejahtera,1139618
+2026-07-06,Pembayaran belanja,Belanja Perjalanan Dinas,CV Riau Mandiri,1090608
+2026-07-06,Pembayaran belanja,Belanja Pemeliharaan,Toko Sejahtera,4929712
+2026-07-06,Pembayaran belanja,Belanja Konsumsi,UD Sumber Rejeki,3197594
+2026-07-07,Pembayaran belanja,Belanja Jasa,CV Riau Mandiri,528388
+2026-07-09,Pembayaran belanja,Belanja ATK,PT Bina Karya,1805169
+2026-07-10,Pembayaran belanja,Belanja Jasa,PT Andalan Nusa,1956379
+2026-07-13,Pembayaran belanja,Belanja Jasa,PT Andalan Nusa,14910051
+2026-07-14,Pembayaran belanja,Belanja ATK,PT Bina Karya,21185916
+2026-07-15,Pembayaran belanja,Belanja Pemeliharaan,CV Maju Jaya,48998809
+2026-07-16,Pembayaran belanja,Belanja Jasa,CV Maju Jaya,3045317
+2026-07-17,Pembayaran belanja,Belanja ATK,PT Andalan Nusa,1610712
+2026-07-17,Pembayaran belanja,Belanja Perjalanan Dinas,Toko Sejahtera,6644646
+2026-07-20,Pembayaran belanja,Belanja Pemeliharaan,PT Andalan Nusa,7965571
+2026-07-21,Pembayaran belanja,Belanja Konsumsi,Toko Sejahtera,4385946
+2026-07-21,Pembayaran belanja,Belanja Perjalanan Dinas,PT Bina Karya,848007
+2026-07-22,Pembayaran belanja,Belanja Jasa,PT Bina Karya,4009175
+2026-07-23,Pembayaran belanja,Belanja ATK,PT Bina Karya,794658
+2026-07-24,Pembayaran belanja,Belanja Konsumsi,UD Sumber Rejeki,2720204
+2026-07-24,Pembayaran belanja,Belanja Pemeliharaan,CV Maju Jaya,28526281
+2026-07-24,Pembayaran belanja,Belanja ATK,CV Maju Jaya,644893
+2026-07-27,Pembayaran belanja,Belanja Jasa,PT Bina Karya,3079708
+2026-07-28,Pembayaran belanja,Belanja Pemeliharaan,Toko Sejahtera,15391008
+2026-07-28,Pembayaran belanja,Belanja ATK,PT Bina Karya,4651292
+2026-07-28,Pembayaran belanja,Belanja ATK,PT Bina Karya,4651292
+2026-07-28,Pembayaran belanja,Belanja Pemeliharaan,Toko Sejahtera,749008
+2026-07-28,Pembayaran belanja,Belanja ATK,PT Bina Karya,4651292
+2026-07-28,Pembayaran belanja,Belanja ATK,PT Bina Karya,4651292
+2026-07-28,Pembayaran belanja,Belanja Pemeliharaan,CV Maju Jaya,1077840
+2026-07-28,Pembayaran belanja,Belanja Pemeliharaan,PT Bina Karya,252265
+2026-07-29,Pembayaran belanja,Belanja Pemeliharaan,PT Bina Karya,2009054
+2026-07-30,Pembayaran belanja,Belanja Jasa,PT Bina Karya,3967221
+2026-08-02,Pembayaran akhir pekan,Belanja Jasa,UD Sumber Rejeki,2137000
+2026-08-03,Pembayaran belanja,Belanja Pemeliharaan,UD Sumber Rejeki,11614274
+2026-08-04,Pembayaran belanja,Belanja ATK,PT Bina Karya,3022907
+2026-08-04,Pembayaran belanja,Belanja Jasa,CV Maju Jaya,1250710
+2026-08-05,Pembayaran belanja,Belanja ATK,UD Sumber Rejeki,1879189
+2026-08-05,Pembayaran belanja,Belanja Perjalanan Dinas,CV Riau Mandiri,1397484
+2026-08-06,Pembayaran belanja,Belanja ATK,PT Bina Karya,1094638
+2026-08-07,Pembayaran belanja,Belanja Konsumsi,CV Riau Mandiri,16170651
+2026-08-07,Pembayaran belanja,Belanja Jasa,CV Riau Mandiri,1299141
+2026-08-07,Pembayaran belanja,Belanja Konsumsi,UD Sumber Rejeki,1703666
+2026-08-07,Pembayaran belanja,Belanja Konsumsi,UD Sumber Rejeki,17116226
+2026-08-10,Pembayaran belanja,Belanja Perjalanan Dinas,PT Andalan Nusa,1822453
+2026-08-10,Pembayaran belanja,Belanja Jasa,UD Sumber Rejeki,2001350
+2026-08-12,Pembayaran belanja,Belanja Jasa,CV Riau Mandiri,1064598
+2026-08-13,Pembayaran belanja,Belanja Jasa,PT Andalan Nusa,1803836
+2026-08-13,Pembayaran belanja,Belanja Konsumsi,PT Bina Karya,1156789
+2026-08-13,Pembayaran belanja,Belanja ATK,PT Bina Karya,5721629
+2026-08-14,Pembayaran belanja,Belanja ATK,PT Bina Karya,5391530
+2026-08-14,Pembayaran belanja,Belanja Pemeliharaan,PT Bina Karya,8783142
+2026-08-14,Pembayaran belanja,Belanja Konsumsi,UD Sumber Rejeki,9175160
+2026-08-17,Pembayaran belanja,Belanja ATK,Toko Sejahtera,4244209
+2026-08-17,Pembayaran belanja,Belanja ATK,UD Sumber Rejeki,1349859
+2026-08-17,Pembayaran belanja,Belanja Pemeliharaan,Toko Sejahtera,3707757
+2026-08-17,Pembayaran belanja,Belanja Jasa,CV Maju Jaya,19614594
+2026-08-18,Pembayaran belanja,Belanja ATK,CV Maju Jaya,2666884
+2026-08-18,Pembayaran belanja,Belanja Konsumsi,CV Riau Mandiri,1033940
+2026-08-19,Pembayaran belanja,Belanja Jasa,Toko Sejahtera,2761148
+2026-08-19,Pembayaran belanja,Belanja Konsumsi,UD Sumber Rejeki,4227469
+2026-08-20,Pembayaran belanja,Belanja Pemeliharaan,UD Sumber Rejeki,87839643
+2026-08-20,Pembayaran belanja,Belanja Pemeliharaan,Toko Sejahtera,1177311
+2026-08-21,Pembayaran belanja,Belanja ATK,CV Riau Mandiri,10565781
+2026-08-21,Pembayaran belanja,Belanja Pemeliharaan,PT Andalan Nusa,1214556
+2026-08-21,Pembayaran belanja,Belanja Perjalanan Dinas,PT Andalan Nusa,6870210
+2026-08-21,Pembayaran belanja,Belanja Jasa,Toko Sejahtera,1870344
+2026-08-21,Pembayaran belanja,Belanja Jasa,CV Riau Mandiri,2066862
+2026-08-21,Pembayaran belanja,Belanja Jasa,CV Riau Mandiri,2213465
+2026-08-26,Pembayaran belanja,Belanja Pemeliharaan,Toko Sejahtera,731012
+2026-08-27,Pembayaran belanja,Belanja ATK,CV Riau Mandiri,4777206
+2026-08-28,Pembayaran belanja,Belanja Pemeliharaan,PT Andalan Nusa,4640200
+2026-08-28,Pembayaran belanja,Belanja Jasa,CV Maju Jaya,20567610
+2026-08-28,Pembayaran belanja,Belanja ATK,PT Bina Karya,4519850
+2026-08-31,Pembayaran belanja,Belanja Jasa,CV Maju Jaya,5629502
+2026-09-01,Pembayaran belanja,Belanja Konsumsi,PT Andalan Nusa,1015828
+2026-09-02,Pembayaran belanja,Belanja Perjalanan Dinas,UD Sumber Rejeki,165841
+2026-09-02,Pembayaran belanja,Belanja Pemeliharaan,UD Sumber Rejeki,3903491
+2026-09-02,Pembayaran belanja,Belanja Perjalanan Dinas,CV Riau Mandiri,402118
+2026-09-02,Pembayaran belanja,Belanja Perjalanan Dinas,UD Sumber Rejeki,2418333
+2026-09-03,Pembayaran belanja,Belanja Pemeliharaan,UD Sumber Rejeki,7749081
+2026-09-04,Pembayaran belanja,Belanja ATK,PT Bina Karya,498844
+2026-09-08,Pembayaran belanja,Belanja Perjalanan Dinas,CV Maju Jaya,1256513
+2026-09-09,Pembayaran belanja,Belanja Jasa,PT Bina Karya,1622423
+2026-09-09,Pembayaran belanja,Belanja Pemeliharaan,CV Maju Jaya,187587
+2026-09-09,Pembayaran belanja,Belanja ATK,UD Sumber Rejeki,2554929
+2026-09-10,Pembayaran belanja,Belanja Pemeliharaan,Toko Sejahtera,5257331
+2026-09-10,Pembayaran belanja,Belanja Pemeliharaan,PT Bina Karya,6428835
+2026-09-10,Pembayaran belanja,Belanja ATK,PT Andalan Nusa,5054766
+2026-09-10,Pembayaran belanja,Belanja Jasa,PT Bina Karya,7749122
+2026-09-14,Pembayaran belanja,Belanja ATK,PT Bina Karya,6666362
+2026-09-14,Pembayaran belanja,Belanja Jasa,PT Bina Karya,17749528
+2026-09-14,Pembayaran belanja,Belanja Jasa,PT Bina Karya,3041417
+2026-09-15,Pembayaran belanja,Belanja Pemeliharaan,CV Maju Jaya,735781
+2026-09-16,Pembayaran belanja,Belanja Jasa,CV Riau Mandiri,1340769
+2026-09-17,Pembayaran belanja,Belanja Jasa,CV Riau Mandiri,26665955
+2026-09-18,Pembayaran belanja,Belanja Pemeliharaan,Toko Sejahtera,8201886
+2026-09-18,Pembayaran belanja,Belanja Pemeliharaan,CV Riau Mandiri,6447244
+2026-09-21,Pembayaran belanja,Belanja Perjalanan Dinas,CV Maju Jaya,185293
+2026-09-21,Pembayaran belanja,Belanja ATK,CV Maju Jaya,842289
+2026-09-22,Pembayaran belanja,Belanja ATK,PT Andalan Nusa,2124958
+2026-09-22,Pembayaran belanja,Belanja Konsumsi,PT Bina Karya,6282623
+2026-09-23,Pembayaran belanja,Belanja ATK,PT Andalan Nusa,10914590
+2026-09-24,Pembayaran belanja,Belanja Perjalanan Dinas,PT Bina Karya,6524693
+2026-09-25,Pembayaran belanja,Belanja Perjalanan Dinas,UD Sumber Rejeki,649072
+2026-09-25,Pembayaran belanja,Belanja Pemeliharaan,Toko Sejahtera,3194953
+2026-09-30,Pembayaran belanja,Belanja Jasa,PT Bina Karya,5190046
+2026-09-30,Pembayaran belanja,Belanja Jasa,PT Andalan Nusa,3120367
+2026-09-30,Pembayaran belanja,Belanja Pemeliharaan,Toko Sejahtera,1167346
